@@ -1,0 +1,1 @@
+ALTER TABLE "articles" ADD COLUMN "timestamp" timestamp DEFAULT now() NOT NULL;
